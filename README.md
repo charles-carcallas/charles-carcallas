@@ -1,6 +1,6 @@
 # Hi, I'm Charles 👋
 
-**Full-stack web developer** from Clarin, Bohol, Philippines — third-year BS Computer Science student at Bohol Island State University–Clarin Campus.
+**Full-stack web developer** from Clarin, Bohol, Philippines, third-year BS Computer Science student at Bohol Island State University–Clarin Campus.
 
 I build data-driven web applications end to end: relational schema design, authentication, backend logic, responsive interfaces, and deployment. Most of what I ship solves a concrete problem for someone who actually uses it.
 
@@ -32,7 +32,7 @@ I build data-driven web applications end to end: relational schema design, authe
 
 ## 📌 Featured Projects
 
-### TEBANS — Electricity Billing Alert & Notification System
+### TEBANS - Electricity Billing Alert & Notification System
 A billing and notification platform for an electric cooperative, with four role-based dashboards for admin, meter reader, cashier, and consumer.
 
 - 11-entity relational schema covering consumers, meter readings, bills, payments, and disconnection requests
@@ -56,8 +56,8 @@ Hardware project I led as project lead and hardware lead of a five-person team.
 
 ## 📫 Get in touch
 
-- **Email** — charles.carcallas.dev@gmail.com
-- **Portfolio** — _coming soon_
-- **Facebook** — _coming soon_
+- **Email** - charles.carcallas.dev@gmail.com
+- **Portfolio** - _coming soon_
+- **Facebook** - _coming soon_
 
 If you need a web application, a database designed properly, or a business site that actually loads fast, send me a message. Happy to talk through what you need before you commit to anything.
